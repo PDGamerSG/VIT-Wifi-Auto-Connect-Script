@@ -1,4 +1,5 @@
-schtasks /create /tn "CollegeWiFiLogin" /tr "\"C:\Python314\python.exe\" \"D:\Data\Save\WIFI\wifi_login.py\"" /sc onevent /ec "Microsoft-Windows-NetworkProfile/Operational" /mo "*[System[Provider[@Name='Microsoft-Windows-NetworkProfile'] and EventID=10000]]" /rl highest /ru "Admin" /it /f
-
+python -m pip install requests
 
 python --version] ran this to check where is the python installed
+
+schtasks /create /tn "CollegeWiFiLogin" /tr "\"C:\Users\Administrator\AppData\Local\Programs\Python\Python313\python.exe\" \"E:\Data\Save\WIFI\wifi_login.py\"" /sc onevent /ec "Microsoft-Windows-NetworkProfile/Operational" /mo "*[System[Provider[@Name='Microsoft-Windows-NetworkProfile'] and EventID=10000]]" /rl highest /ru "Administrator" /it /f
